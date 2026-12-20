@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=220&section=header&text=Fl%C3%A1vio%20Inoc%C3%AAncio&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Landing%20Pages%20%26%20Sistemas%20Web&descAlignY=58&descSize=18" width="100%" alt="Flávio Inocêncio — Full-Stack Developer" />
+<img src="./assets/banner.svg" width="100%" alt="Flávio Inocêncio — Full-Stack Developer" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=620&lines=Landing+pages+que+convertem+visitantes+em+clientes;Sistemas+web+e+dashboards+sob+medida;JavaScript+%C2%B7+TypeScript+%C2%B7+Node.js" alt="Landing pages, sistemas web e dashboards" />
 
@@ -53,9 +53,3 @@ Transformo ideias em páginas rápidas, bonitas e pensadas para o celular — co
 ## 📬 Vamos tirar seu projeto do papel?
 
 Se você precisa de uma página que traga clientes pelo WhatsApp ou de um sistema para organizar seu negócio, me chama — respondo por aqui mesmo pelo GitHub.
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1d4ed8,100:0f172a&height=110&section=footer" width="100%" alt="" />
-
-</div>
